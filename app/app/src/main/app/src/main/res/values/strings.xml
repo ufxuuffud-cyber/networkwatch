@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مراقب الشبكة</string>
+    <string name="scan">افحص الشبكة دلوقتي</string>
+    <string name="usage_perm">فعّل صلاحية استهلاك التطبيقات</string>
+    <string name="ready">اضغط "افحص الشبكة" عشان تشوف الأجهزة المتصلة</string>
+    <string name="scanning">جاري الفحص...</string>
+    <string name="no_wifi">التليفون مش متصل بـ Wi-Fi</string>
+</resources>
